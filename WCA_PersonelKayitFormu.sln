@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WCA_PersonelKayitFormu", "WCA_PersonelKayitFormu\WCA_PersonelKayitFormu.csproj", "{1E6697F5-7A08-49EB-A938-96A621360C58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E6697F5-7A08-49EB-A938-96A621360C58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E6697F5-7A08-49EB-A938-96A621360C58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E6697F5-7A08-49EB-A938-96A621360C58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E6697F5-7A08-49EB-A938-96A621360C58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A233DF79-A26D-46B2-A69A-983F8F3EFE04}
+	EndGlobalSection
+EndGlobal
